@@ -1,6 +1,6 @@
 # Sakala Infra
 
-**Sakala Infra** adalah local runtime playground dan kontrak infrastruktur awal untuk **Sakala**, project deployment open-source yang didukung **PT Media Sarana Data / GMEDIA** sebagai founding sponsor dan infrastructure supporter.
+**Sakala Infra** adalah local runtime playground dan kontrak infrastruktur awal untuk **Sakala**, project deployment open-source yang didukung **GMEDIA - PT Media Sarana Data** sebagai founding sponsor dan infrastructure supporter.
 
 Repository ini menyediakan lingkungan minimal untuk menguji routing aplikasi dan integrasi `sakala-agent`. Repository ini belum merupakan infrastruktur production.
 
